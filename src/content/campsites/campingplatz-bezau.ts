@@ -29,7 +29,7 @@ const campingplatzBezau: CampsiteConfig = {
   pillars: [
     {
       title: "Am Ufer der Bregenzerach",
-      text: "Direkt an der Bregenzerach gelegen, einen Kilometer außerhalb von Bezau — Baden in der Ache inklusive.",
+      text: "Direkt an der Bregenzerach gelegen, einen Kilometer außerhalb von Bezau — das Rauschen des Wassers immer als Begleiter.",
       image: { src: `${IMG}/gallery-c247d79993.webp`, alt: "Die klare Bregenzerach mit Felsufern und Bergblick im Bregenzerwald" },
     },
     {
